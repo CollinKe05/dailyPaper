@@ -1,0 +1,32 @@
+{
+  "interest_keywords": [
+    "large language model",
+    "LLM agents",
+    "RAG",
+    "embodied AI",
+    "robotics",
+    "vision-language-action",
+    "world model",
+    "machine learning",
+    "deep learning",
+    "computer vision",
+    "multimodal",
+    "diffusion",
+    "video generation",
+    "quantization",
+    "model compression",
+    "edge AI",
+    "on-device inference",
+    "inference optimization",
+    "memory optimization",
+    "KV cache",
+    "speculative decoding",
+    "GPU",
+    "NPU",
+    "AI accelerator",
+    "chip architecture"
+  ],
+  "default_count": 30,
+  "language": "zh-CN",
+  "beginner_friendly": true
+}
